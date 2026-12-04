@@ -66,8 +66,11 @@ public class Notebook extends Computer {
 
 :::info
 
-Im Konstruktor einer Unterklasse muss mit `super(...)` ein Konstruktor der
-Oberklasse aufgerufen werden.
+Im Konstruktor einer Unterklasse wird immer ein Konstruktor der Oberklasse
+aufgerufen — entweder explizit mit `super(...)` oder implizit mit `super()`.
+Existiert kein parameterloser Konstruktor in der Oberklasse, muss `super(...)`
+explizit aufgerufen werden. Ein expliziter Aufruf muss die erste Anweisung im
+Konstruktor sein.
 
 :::
 
