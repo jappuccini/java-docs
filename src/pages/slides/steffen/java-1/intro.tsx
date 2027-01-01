@@ -2,6 +2,8 @@ import Link from '@docusaurus/Link';
 import Slides from '../../../../components/Slides';
 import { NKR } from '../../../../components/Slides/nkr';
 
+const ASK_URL = 'https://arsnova.eu/de/join/W4B7U4';
+
 export default function Intro(): React.JSX.Element {
   return (
     <Slides title="Einführung und Organisatorisches">
@@ -114,10 +116,7 @@ export default function Intro(): React.JSX.Element {
           <ul>
             <li className="fragment">Hand heben</li>
             <li className="fragment">
-              Anonym auf{' '}
-              <Link to="https://frag.jetzt/participant/room/12501321">
-                Frag jetzt
-              </Link>
+              Anonym auf <Link to={ASK_URL}>arsnova.eu</Link>
             </li>
           </ul>
         </section>
@@ -383,10 +382,7 @@ export default function Intro(): React.JSX.Element {
               <Link to="/additional-material/steffen/Allgemein">
                 Aufgaben-Hilfe
               </Link>{' '}
-              ·{' '}
-              <Link to="https://frag.jetzt/participant/room/12501321">
-                Frag jetzt
-              </Link>
+              · <Link to={ASK_URL}>Fragen auf arsnova.eu</Link>
             </p>
           </div>
         </section>

@@ -28,4 +28,4 @@ tags: []
 - 27.02.2026 & 06.03.2026 Klausurvorbereitung
 - 10.03.2026 Klausur
 
-Links: [Frag jetzt](https://frag.jetzt/participant/room/12501321)
+Links: [Fragen stellen](https://arsnova.eu/de/join/W4B7U4)
