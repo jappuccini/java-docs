@@ -59,6 +59,15 @@ const config: Config = {
         light: 'default',
         dark: 'dark',
       },
+      options: {
+        class: {
+          curve: 'rounded',
+          nodeSpacing: 50,
+          rankSpacing: 50,
+          diagramPadding: 8,
+        },
+        lineHops: 'arc',
+      },
     },
     navbar: {
       title: 'Startseite',
