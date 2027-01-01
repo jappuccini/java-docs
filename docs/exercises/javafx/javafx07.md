@@ -53,12 +53,12 @@ classDiagram
 
 ```mermaid
 flowchart LR
-   vbox[**VBox**
-   fx:controller=_Pfad_.Controller]
-   canvas[**Canvas**
+   vbox["`**VBox**
+   fx:controller=_Pfad_.Controller`"]
+   canvas["`**Canvas**
    fx:id=canvas
    width=1000.0
-   height=1000.0]
+   height=1000.0`"]
    vbox --> canvas
 ```
 

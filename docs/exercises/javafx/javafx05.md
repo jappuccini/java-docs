@@ -43,15 +43,15 @@ classDiagram
 
 ```mermaid
 flowchart LR
-   vbox[**VBox**
-   fx:controller=_Pfad_.Controller]
-   textfield[**TextField**
-   fx:id=inputTextField]
-   button[**Button**
+   vbox["`**VBox**
+   fx:controller=_Pfad_.Controller`"]
+   textfield["`**TextField**
+   fx:id=inputTextField`"]
+   button["`**Button**
    text=Berechnen
-   onAction=#calculate]
-   label[**Label**
-   fx:id=outputLabel]
+   onAction=#calculate`"]
+   label["`**Label**
+   fx:id=outputLabel`"]
    vbox --> textfield
    vbox --> button
    vbox --> label

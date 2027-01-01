@@ -37,47 +37,47 @@ classDiagram
 
 ```mermaid
 flowchart LR
-   gridpane[**GridPane**
-   fx:controller=_Pfad_.Controller]
-   label1[**Label**
+   gridpane["`**GridPane**
+   fx:controller=_Pfad_.Controller`"]
+   label1["`**Label**
    text=Anfangskapital
    GridPane.columnIndex=0
-   GridPane.rowIndex=0]
-   label2[**Label**
+   GridPane.rowIndex=0`"]
+   label2["`**Label**
    text=Zinssatz
    GridPane.columnIndex=0
-   GridPane.rowIndex=1]
-   label3[**Label**
+   GridPane.rowIndex=1`"]
+   label3["`**Label**
    text=Laufzeit
    GridPane.columnIndex=0
-   GridPane.rowIndex=2]
-   label4[**Label**
+   GridPane.rowIndex=2`"]
+   label4["`**Label**
    text=Zinsen
    GridPane.columnIndex=0
-   GridPane.rowIndex=3]
-   label5[**Label**
+   GridPane.rowIndex=3`"]
+   label5["`**Label**
    fx:id=interestLabel
    GridPane.columnIndex=1
-   GridPane.rowIndex=3]
-   textfield1[**TextField**
+   GridPane.rowIndex=3`"]
+   textfield1["`**TextField**
    fx:id=initialCapitalTextField
    GridPane.columnIndex=1
-   GridPane.rowIndex=0]
-   textfield2[**TextField**
+   GridPane.rowIndex=0`"]
+   textfield2["`**TextField**
    fx:id=interestRateTextField
    GridPane.columnIndex=1
-   GridPane.rowIndex=1]
-   textfield3[**TextField**
+   GridPane.rowIndex=1`"]
+   textfield3["`**TextField**
    fx:id=runningTimeTextField
    GridPane.columnIndex=1
-   GridPane.rowIndex=2]
-   button[**Button**
+   GridPane.rowIndex=2`"]
+   button["`**Button**
    text=Zinsen berechnen
    onAction=#calculateInterest
    GridPane.columnIndex=0
    GridPane.rowIndex=4
    GridPane.columnSpan=2
-   GridPane.halignment=CENTER]
+   GridPane.halignment=CENTER`"]
    gridpane --> label1
    gridpane --> textfield1
    gridpane --> label2

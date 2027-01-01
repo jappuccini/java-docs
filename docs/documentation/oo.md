@@ -52,21 +52,21 @@ Schnittstellen (Interfaces) realisiert.
 ```mermaid
 flowchart LR
    subgraph Realität
-      computer["**PC**
+      computer["`**PC**
                _Mainboard_ (Hersteller, Modell, UPE, Format,...)
                _CPU_ (Hersteller, Modell, UPE, Sockel, L1-Cache,...)
                _Arbeitsspeicher_ (Hersteller, Modell, UPE, Speichergröße,...)
                _Grafikkarte_ (Hersteller, Modell, UPE, Chipsatz,...)
-               ..."]
+               ...`"]
    end
    subgraph Java
-      computer2[**Computer**
+      computer2["`**Computer**
                description: String
                cpu: Cpu
-               memoryInGb: int]
-      cpu[**Cpu**
+               memoryInGb: int`"]
+      cpu["`**Cpu**
           powerInGhz: double
-          numberOfCores: int]
+          numberOfCores: int`"]
    end
    Realität --> Java
 ```

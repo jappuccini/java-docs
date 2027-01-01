@@ -77,9 +77,9 @@ classDiagram
 
 ```mermaid
 flowchart LR
-   board[**ChessBoard**
+   board["`**ChessBoard**
    fx:controller=_Pfad_.Controller
-   fx:id=board]
+   fx:id=board`"]
 ```
 
 ## Allgemeine Hinweise

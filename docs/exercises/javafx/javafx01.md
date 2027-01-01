@@ -28,15 +28,15 @@ classDiagram
 
 ```mermaid
 flowchart LR
-   vbox[**VBox**
-   fx:controller=_Pfad_.Controller]
-   canvas[**Canvas**
+   vbox["`**VBox**
+   fx:controller=_Pfad_.Controller`"]
+   canvas["`**Canvas**
    fx:id=canvas
    width=500.0
-   height=500.0]
-   button[**Button**
+   height=500.0`"]
+   button["`**Button**
    text=Kreis zeichnen
-   onAction=#drawCircle]
+   onAction=#drawCircle`"]
    vbox --> canvas
    vbox --> button
 ```
