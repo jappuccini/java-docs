@@ -1,10 +1,9 @@
 # Skills
 
-These skills are from [github.com/mattpocock/skills](https://github.com/mattpocock/skills),
-vendored into the flat `.agents/skills/` layout.
+These skills are vendored from
+[github.com/mattpocock/skills](https://github.com/mattpocock/skills) into the
+flat `.agents/skills/` layout so they travel with the repo.
 
-- OS-provided skills (`omarchy-*`, `superwhisper`) stay in `~/.agents/skills/`
-  and are not vendored. Per-skill `agents/openai.yaml` Codex config is dropped.
 - Any deviation from upstream lives at the end of the affected file, wrapped in
   `<!-- BEGIN local adjustments -->` / `<!-- END local adjustments -->` blocks, so upstream
   updates can be re-merged and the local tweaks re-applied.
@@ -17,11 +16,11 @@ vendored into the flat `.agents/skills/` layout.
 
 ## Updating from upstream
 
-1. Check out the new tag outside the repo, e.g.
-   `git clone --depth 1 --branch vX.Y.Z https://github.com/mattpocock/skills.git /tmp/opencode/skills-upstream`.
+1. Check out the new release somewhere outside the repo, e.g.
+   `git clone --depth 1 --branch vX.Y.Z https://github.com/mattpocock/skills.git "$TMPDIR/skills-upstream"`.
 2. Replace the vendored skill directories in `.agents/skills/` from upstream's
-   `skills/engineering/*` and `skills/productivity/*`, dropping each skill's
-   `agents/openai.yaml` and the upstream `README.md`.
+   `skills/engineering/*` and `skills/productivity/*`, dropping the upstream
+   `README.md` and any per-harness config files.
 3. Re-append the `<!-- BEGIN local adjustments -->` blocks to:
    `setup-matt-pocock-skills/issue-tracker-github.md`, `to-spec/SKILL.md`,
    and `to-tickets/SKILL.md`.

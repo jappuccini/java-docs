@@ -27,8 +27,8 @@ operations.
   where `<blocker-db-id>` is the blocker's numeric **database id**
   (`gh api repos/<owner>/<repo>/issues/<n> --jq .id`, _not_ the `#number` or
   `node_id`). Native dependencies are the only blocking source: do not put a
-  `## Blocked by` section in the issue body — omo ignores body blocking text on
-  GitHub. A ticket is unblocked when every blocker is closed.
+  `## Blocked by` section in the issue body. A ticket is unblocked when every
+  blocker is closed.
 - **Count open blockers**:
   `gh api repos/<owner>/<repo>/issues/<n> --jq .issue_dependencies_summary.blocked_by`
   (open blockers only; 0 means startable). `gh issue view <n> --json blockedBy`

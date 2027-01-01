@@ -16,7 +16,7 @@ corresponding label string from this table.
 
 ## Workflow labels
 
-These follow the same conventions as the `omo` repo:
+These labels supplement the five triage roles:
 
 - **`spec`**: specs/PRDs from `/to-spec`. A spec is not claimable work: it
   carries `spec` and `ai-created` and never a triage label — in particular,
