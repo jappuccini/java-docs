@@ -53,31 +53,31 @@ classDiagram
 
 ```mermaid
 flowchart LR
-   gridpane[**GridPane**
-   fx:controller=_Pfad_.LoginController]
-   label1[**Label**
+   gridpane["`**GridPane**
+   fx:controller=_Pfad_.LoginController`"]
+   label1["`**Label**
    text=Benutzername
    GridPane.columnIndex=0
-   GridPane.rowIndex=0]
-   label2[**Label**
+   GridPane.rowIndex=0`"]
+   label2["`**Label**
    text=Passwort
    GridPane.columnIndex=0
-   GridPane.rowIndex=1]
-   textfield1[**TextField**
+   GridPane.rowIndex=1`"]
+   textfield1["`**TextField**
    fx:id=userNameTextField
    GridPane.columnIndex=1
-   GridPane.rowIndex=0]
-   textfield2[**TextField**
+   GridPane.rowIndex=0`"]
+   textfield2["`**TextField**
    fx:id=passwordTextField
    GridPane.columnIndex=1
-   GridPane.rowIndex=1]
-   button[**Button**
+   GridPane.rowIndex=1`"]
+   button["`**Button**
    text=Anmelden
    onAction=#login
    GridPane.columnIndex=0
    GridPane.rowIndex=2
    GridPane.columnSpan=2
-   GridPane.halignment=CENTER]
+   GridPane.halignment=CENTER`"]
    gridpane --> label1
    gridpane --> textfield1
    gridpane --> label2
@@ -89,10 +89,10 @@ flowchart LR
 
 ```mermaid
 flowchart LR
-   vbox[**VBox**
-   fx:controller=_Pfad_.UserController]
-   label[**Label**
-   fx:id=greetingsLabel]
+   vbox["`**VBox**
+   fx:controller=_Pfad_.UserController`"]
+   label["`**Label**
+   fx:id=greetingsLabel`"]
    vbox --> label
 ```
 

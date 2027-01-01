@@ -46,13 +46,13 @@ classDiagram
 
 ```mermaid
 flowchart LR
-   vbox[**VBox**
-   fx:controller=_Pfad_.Controller]
-   imageview[**ImageView**
-   fx:id=diceImageView]
-   button[**Button**
+   vbox["`**VBox**
+   fx:controller=_Pfad_.Controller`"]
+   imageview["`**ImageView**
+   fx:id=diceImageView`"]
+   button["`**Button**
    text=Würfeln
-   onAction=#rollTheDice]
+   onAction=#rollTheDice`"]
    vbox --> imageview
    vbox --> button
 ```

@@ -51,31 +51,31 @@ classDiagram
 
 ```mermaid
 flowchart LR
-   vbox[**VBox**
-   fx:controller=_Pfad_.Controller]
-   group[**Group**]
-   circle1[**Circle**
+   vbox["`**VBox**
+   fx:controller=_Pfad_.Controller`"]
+   group["`**Group**`"]
+   circle1["`**Circle**
    fx:id=layer1
-   radius=25]
-   circle2[**Circle**
+   radius=25`"]
+   circle2["`**Circle**
    fx:id=layer2
-   radius=50]
-   circle3[**Circle**
+   radius=50`"]
+   circle3["`**Circle**
    fx:id=layer3
-   radius=75]
-   circle4[**Circle**
+   radius=75`"]
+   circle4["`**Circle**
    fx:id=layer4
-   radius=100]
-   hbox[**HBox**]
-   button1[**Button**
+   radius=100`"]
+   hbox["`**HBox**`"]
+   button1["`**Button**
    text=Einschalten
-   onAction=#switchOn]
-   button2[**Button**
+   onAction=#switchOn`"]
+   button2["`**Button**
    text=Ausschalten
-   onAction=#switchOff]
-   button3[**Button**
+   onAction=#switchOff`"]
+   button3["`**Button**
    text=Farbe wechseln
-   onAction=#switchColor]
+   onAction=#switchColor`"]
    vbox --> group
    vbox --> hbox
    group --> circle1
