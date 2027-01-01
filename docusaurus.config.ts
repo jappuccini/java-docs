@@ -33,6 +33,7 @@ const config: Config = {
         docs: {
           routeBasePath: '/',
           sidebarPath: './sidebars.ts',
+          exclude: ['agents/**', 'adr/**'],
           editUrl: 'https://github.com/jappuccini/java-docs/tree/main/',
         },
         blog: false,
