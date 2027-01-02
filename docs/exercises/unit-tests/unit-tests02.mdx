@@ -3,6 +3,8 @@ title: UnitTests02
 description: ''
 ---
 
+import Exercise from '@site/src/components/Exercise';
+
 Erstelle die JUnit5-Testklasse `RentalTest` und erweitere die Klasse `Rental`
 aus Übungsaufgabe [Exceptions01](../exceptions/exceptions01) anhand des
 abgebildeten Klassendiagramms.
@@ -16,27 +18,23 @@ classDiagram
     Engine --o Vehicle
     Rental o-- Vehicle
     Partner <|.. Rental : implements
-    TravelAgency o-- Partner
     RentalTest o-- Rental
 
     class Vehicle {
         <<abstract>>
-        -make: String #123;final#125;
-        -model: String #123;final#125;
-        -engine: Engine #123;final#125;
-        #speedInKmh: double
+        -make: String
+        -model: String
+        -engine: Engine
+        #speed: double
         -numberOfVehicles: int$
         +Vehicle(make: String, model: String, engine: Engine)
-        +make() String
-        +model() String
-        +engine() Engine
-        +getSpeedInKmh() double
+        +getMake() String
+        +getModel() String
+        +getEngine() Engine
+        +getNumberOfVehicles()$ int
         +accelerate(valueInKmh: int) void #123;final#125;
         +brake(valueInKmh: int) void #123;final#125;
-        +equals(object: Object) boolean
-        +hashCode() int
-        +toString() String
-        +getNumberOfVehicles()$ int
+        +print() void
     }
 
     class Engine {
@@ -45,63 +43,49 @@ classDiagram
         PETROL = Benzin
         GAS = Gas
         ELECTRO = Elektro
-        -description: String #123;final#125;
+        -description: String
+        +getDescription() String
     }
 
     class Car {
         <<final>>
-        -seats: int #123;final#125;
+        -seats: int
         +Car(make: String, model: String, engine: Engine, seats: int)
-        +seats() int
+        +getSeats() int
         +doATurboBoost() void
-        +equals(object: Object) boolean
-        +hashCode() int
-        +toString() String
+        +print() void
     }
 
     class Truck {
         <<final>>
-        -cargo: int #123;final#125;
+        -cargo: int
         -isTransformed: boolean
         +Truck(make: String, model: String, engine: Engine, cargo: int)
-        +cargo() int
+        +getCargo() int
         +isTransformed() boolean
         +transform() void
-        +equals(object: Object) boolean
-        +hashCode() int
-        +toString() String
+        +print() void
     }
 
     class Rental {
-        -name: String #123;final#125;
-        -vehicles: List~Vehicle~ #123;final#125;
+        -name: String
+        -vehicles: ArrayList~Vehicle~
         +Rental(name: String)
-        +name() String
-        +vehicles() List~Vehicle~
         +addVehicle(vehicle: Vehicle) void
         +addAllVehicles(vehicles: Vehicle...) void
         +transformAllTrucks() void
         +accelerateAllVehicles(valueInKmh: int) void
-        +equals(object: Object) boolean
-        +hashCode() int
-        +toString() String
+        +print() void
     }
 
     class Partner {
         <<interface>>
-        +toString() String
+        +print() void
     }
 
-    class TravelAgency {
-        -name: String #123;final#125;
-        -partners: List~Partner~ #123;final#125;
-        +TravelAgency(name: String)
-        +name() String
-        +partners() List~Partner~
-        +addPartner(partner: Partner) void
-        +equals(object: Object) boolean
-        +hashCode() int
-        +toString() String
+    class InvalidValueException {
+        <<exception>>
+        +InvalidValueException()
     }
 
     class RentalTest {
@@ -130,3 +114,5 @@ der Fahrzeugvermietung um den eingehenden Wert beschleunigen.
   Ausführen der Methode `void accelerateAllVehicles(valueInKmh: int)` der Klasse
   `Rental` mit einem negativen Wert die Ausnahme `InvalidValueException`
   ausgelöst wird
+
+<Exercise branchSuffix="unit-tests-02" />
