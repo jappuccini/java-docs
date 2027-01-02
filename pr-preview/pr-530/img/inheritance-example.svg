@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 1000 250"
+  aria-hidden="true"
+>
+  <g transform="translate(-250 0)">
+    <rect
+      x="512"
+      y="8"
+      width="476"
+      height="234"
+      rx="10"
+      fill="none"
+      stroke="var(--sc-border)"
+      stroke-width="2"
+    />
+
+    <text
+      x="536"
+      y="30"
+      fill="var(--sc-muted)"
+      font-family="var(--sc-font-text)"
+      font-size="15"
+      font-weight="700"
+      letter-spacing="2"
+    >
+      nachher
+    </text>
+
+    <g fill="var(--sc-code-bg)" stroke="var(--sc-border)" stroke-width="1.5">
+      <rect x="630" y="40" width="240" height="94" rx="8" />
+      <rect x="540" y="176" width="202" height="58" rx="8" />
+      <rect x="758" y="176" width="202" height="58" rx="8" />
+    </g>
+
+    <g stroke="var(--sc-border)" stroke-width="1.5">
+      <line x1="630" y1="68" x2="870" y2="68" />
+      <line x1="540" y1="202" x2="742" y2="202" />
+      <line x1="758" y1="202" x2="960" y2="202" />
+    </g>
+
+    <g
+      fill="var(--sc-text)"
+      font-family="var(--sc-font-mono)"
+      font-size="17"
+      font-weight="700"
+      text-anchor="middle"
+    >
+      <text x="750" y="59">Animal</text>
+      <text x="641" y="194">Cat</text>
+      <text x="859" y="194">Dog</text>
+    </g>
+
+    <g fill="var(--sc-text)" font-family="var(--sc-font-mono)" font-size="15">
+      <text x="644" y="88">- name: String</text>
+      <text x="644" y="106">- age: int</text>
+      <text x="644" y="124">+ getName()</text>
+
+      <text x="554" y="222">+ meow()</text>
+      <text x="772" y="222">+ bark()</text>
+    </g>
+
+    <g
+      fill="none"
+      stroke="var(--sc-muted)"
+      stroke-width="2"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    >
+      <path d="M 641 176 L 641 154 L 859 154 L 859 176" />
+      <line x1="750" y1="154" x2="750" y2="146" />
+    </g>
+
+    <polygon
+      points="736,146 764,146 750,134"
+      fill="var(--sc-code-bg)"
+      stroke="var(--sc-text)"
+      stroke-width="2"
+      stroke-linejoin="round"
+    />
+  </g>
+</svg>
