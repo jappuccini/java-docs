@@ -3,6 +3,8 @@ title: UnitTests04
 description: ''
 ---
 
+import Exercise from '@site/src/components/Exercise';
+
 Erstelle die JUnit5-Testklasse `BookCollectionTest` anhand des abgebildeten
 Klassendiagramms.
 
@@ -16,7 +18,7 @@ classDiagram
 
     class Author {
         <<record>>
-        name: String
+        Name: String
     }
 
     class Book {
@@ -26,11 +28,15 @@ classDiagram
 
     class BookCollection {
         <<record>>
-        collection: Map~Author&sbquo; List~Book~~
+        collection: HashMap~Author&sbquo; List~Book~~
         +addAuthor(author: Author) void
         +addBook(author: Author, book: Book) void
         +getMostDiligentAuthor() Optional~Author~
         +getBookByTitle(title: String) Optional~Book~
+    }
+
+    class DuplicateKeyException {
+        <<exception>>
     }
 
     class BookCollectionTest {
@@ -39,6 +45,7 @@ classDiagram
         -stephenKing: Author
         -georgeRrMartin: Author
         -it: Book
+        -misery: Book
         -aGameOfThrones: Book
         -aClashOfKings: Book
         +setUp() void
@@ -59,8 +66,8 @@ classDiagram
   Büchersammlung vorhanden ist, die Ausnahme `DuplicateKeyException` ausgelöst
   wird
 - Die Testmethode `void testAddBook()` soll prüfen, ob nach dem Ausführen der
-  Methode `void addBook(author: Author, book: Book)` der entsprechende Eintrag
-  aktualisiert wurde
+  Methode `void addBook(author: Author, book: Book)` die Bücher dem
+  entsprechenden Autor in der Büchersammlung hinzugefügt wurden
 - Die Testmethode `void testGetMostDiligentAuthor1()` soll prüfen, ob beim
   Ausführen der Methode `Optional<Author> getMostDiligentAuthor()` auf eine
   befüllte Büchersammlung der Autor mit den meisten Büchern in der
@@ -77,5 +84,7 @@ classDiagram
 
 ## Hinweis
 
-Verweden die Klasse `BookCollection` aus Übungsaufgabe
+Verwende die Klasse `BookCollection` aus Übungsaufgabe
 [Optionals01](../optionals/optionals01).
+
+<Exercise branchSuffix="unit-tests-04" />
