@@ -3,6 +3,8 @@ title: UnitTests03
 description: ''
 ---
 
+import Exercise from '@site/src/components/Exercise';
+
 Erstelle die JUnit5-Testklasse `TelephoneBookTest` anhand des abgebildeten
 Klassendiagramms.
 
@@ -25,8 +27,7 @@ classDiagram
     }
 
     class TelephoneBook {
-        <<record>>
-        entries: Map~Person, TelephoneNumber~
+        -entries: HashMap~Person, TelephoneNumber~
         +addEntry(person: Person, telephoneNumber: TelephoneNumber) void
         +getTelephoneNumberByName(name: String) Optional~TelephoneNumber~
     }
@@ -40,6 +41,9 @@ classDiagram
         +testGetTelephoneNumberByName2() void
     }
 ```
+
+Die Records `Person` und `TelephoneNumber` sind als geschachtelte Typen in
+`TelephoneBook` definiert.
 
 ## Hinweise zur Klasse _TelephoneBookTest_
 
@@ -62,5 +66,7 @@ classDiagram
 
 ## Hinweis
 
-Verweden die Klasse `TelephoneBook` aus Übungsaufgabe
+Verwende die Klasse `TelephoneBook` aus Übungsaufgabe
 [Optionals02](../optionals/optionals02).
+
+<Exercise branchSuffix="unit-tests-03" />
