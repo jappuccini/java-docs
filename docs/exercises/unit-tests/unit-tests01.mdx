@@ -1,0 +1,25 @@
+---
+title: UnitTests01
+description: ''
+---
+
+import Exercise from '@site/src/components/Exercise';
+
+Erstelle die JUnit5-Testklasse `EmployeeTest` und schreibe geeignete
+Komponententests für die Klasse `Employee` aus Übungsaufgabe
+[InnerClasses02](../inner-classes/inner-classes02).
+
+Die Klassen `Employee`, `Person`, `SalaryDecreaseException` und
+`SalaryIncreaseTooHighException` liegen im Übungsbranch ohne Package-Deklaration
+vor. Die Klasse `Employee` stellt die Methoden `int getSalary()` und
+`void setSalary(int salary)` bereit. Beim Aufruf von `setSalary` gelten folgende
+Regeln:
+
+- Ein neues Gehalt, das unter dem bisherigen Gehalt liegt, löst eine
+  `SalaryDecreaseException` aus
+- Ein neues Gehalt, das mehr als 10% über dem bisherigen Gehalt liegt, löst eine
+  `SalaryIncreaseTooHighException` aus
+- Alle anderen Gehaltsanpassungen werden übernommen und können anschließend mit
+  `getSalary()` geprüft werden
+
+<Exercise branchSuffix="unit-tests-01" />
