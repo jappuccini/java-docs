@@ -10,3 +10,17 @@ tags: [unit-tests]
 import DocCardList from '@theme/DocCardList';
 
 <DocCardList />
+
+## Tests ausführen
+
+Die Übungsbranches der Komponententests enthalten ein minimales Maven-Projekt
+mit JUnit 5. Die Produktivklassen liegen unter `src/main/java`, die Testklassen
+unter `src/test/java`. Alle Klassen verwenden keine Package-Deklaration.
+
+- **Terminal:** Im Wurzelverzeichnis des Projekts `mvn test` ausführen
+- **VS Code:** Im Dev Container die Tests über die Test-Ansicht der Java
+  Extension ausführen
+
+Der Dev Container installiert Maven automatisch. Allgemeine Hinweise zu JUnit 5
+findest du unter
+[Komponententests (Unit Tests)](../../documentation/unit-tests).
